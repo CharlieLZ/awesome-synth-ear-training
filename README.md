@@ -10,6 +10,7 @@ A curated index of **synthesizer ear-training tools, reverse-engineering games, 
 | **[Syntorial](https://www.syntorial.com/)** | Desktop / iPad Course | Structured 199-lesson subtractive synthesis curriculum | Free demo + paid full course | Deep step-by-step foundational synthesis course |
 | **[Ableton Learning Synths](https://learningsynths.ableton.com/)** | Interactive Web Playground | Beginner visual introduction to oscillators, filters, envelopes | Free | First-time synth learners understanding basic controls |
 | **[SoundGym](https://www.soundgym.co/)** / **[ToneGym](https://www.tonegym.co/)** | Browser Audio Gym | Mixing EQ/compression & musical pitch ear training | Freemium subscription | Mixing engineers training frequency & dynamics recognition |
+| **[EQ Ear Training Game](https://theaudiostuff.com/tools/ear-training/)** | Browser Game (No Install) | Naming tone frequencies, stopping points of sweeps and small pitch differences by ear | Free, no account | Learning to put a number on what you hear before setting a filter cutoff |
 | **[Vital](https://vital.audio/)** | Free Desktop Wavetable Synth | Full production wavetable & subtractive sound design | Free Basic tier + paid presets | Loading exported `.vital` patches into a real DAW |
 | **[Surge XT](https://surge-synthesizer.github.io/)** | Open-Source Synth | Hybrid subtractive/FM/wavetable synthesis | Free (GPL-3.0) | Open-source synthesis experimentation |
 
